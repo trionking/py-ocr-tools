@@ -1,0 +1,23 @@
+# 가상환경
+venv/
+
+# Python 캐시
+__pycache__/
+*.pyc
+
+# 개인 설정 (인증 경로 등 개인정보 포함)
+config.json
+
+# Google 서비스 계정 키 파일
+*.credentials.json
+*service_account*.json
+gen-lang-client-*.json
+client_secret_*.json
+
+# OCR 결과 출력
+output/
+*.result.txt
+
+# OS 파일
+Thumbs.db
+.DS_Store

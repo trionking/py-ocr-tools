@@ -1,0 +1,14 @@
+{
+    "google_credentials_path": "",
+    "default_input_dir": "",
+    "default_output_dir": "./output",
+    "default_rotate_angle": 90,
+    "ocr_language": "korean",
+    "preprocess": {
+        "shadow": true,
+        "denoise": false,
+        "contrast": false,
+        "sharpen": false,
+        "grayscale": false
+    }
+}
